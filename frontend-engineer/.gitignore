@@ -1,0 +1,7 @@
+node_modules
+dist
+.storybook-out
+.vite
+.next
+coverage
+.DS_Store
